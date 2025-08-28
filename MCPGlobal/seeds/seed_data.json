@@ -1,0 +1,47 @@
+{
+  "suppliers": [
+    {
+      "id": "SUP1",
+      "name": "FreshFarm Suppliers",
+      "contact_email": "orders@freshfarm.example",
+      "contact_whatsapp": "+919900000001",
+      "lead_time_days": 1,
+      "price_multiplier": 1.0
+    },
+    {
+      "id": "SUP2",
+      "name": "UrbanPro Distributors",
+      "contact_email": "procure@urbanpro.example",
+      "contact_whatsapp": "+919900000002",
+      "lead_time_days": 2,
+      "price_multiplier": 1.05
+    }
+  ],
+  "items": [
+    { "sku": "ITEM001", "name": "Tomatoes", "unit": "kg", "par_level": 20, "current_stock": 6, "price_per_unit": 50, "velocity": 5 },
+    { "sku": "ITEM002", "name": "Onions", "unit": "kg", "par_level": 30, "current_stock": 18, "price_per_unit": 40, "velocity": 8 },
+    { "sku": "ITEM003", "name": "Mozzarella Cheese", "unit": "kg", "par_level": 10, "current_stock": 3, "price_per_unit": 420, "velocity": 2 },
+    { "sku": "ITEM004", "name": "Olive Oil", "unit": "ltr", "par_level": 5, "current_stock": 4, "price_per_unit": 600, "velocity": 0.2 },
+    { "sku": "ITEM005", "name": "Pizza Dough (pcs)", "unit": "pcs", "par_level": 100, "current_stock": 40, "price_per_unit": 12, "velocity": 30 },
+    { "sku": "ITEM006", "name": "Chicken Breast", "unit": "kg", "par_level": 15, "current_stock": 7, "price_per_unit": 220, "velocity": 4 },
+    { "sku": "ITEM007", "name": "Garlic", "unit": "kg", "par_level": 8, "current_stock": 2, "price_per_unit": 140, "velocity": 1 },
+    { "sku": "ITEM008", "name": "Basil (bunch)", "unit": "bunch", "par_level": 20, "current_stock": 6, "price_per_unit": 10, "velocity": 3 },
+    { "sku": "ITEM009", "name": "Paneer", "unit": "kg", "par_level": 12, "current_stock": 5, "price_per_unit": 260, "velocity": 2 },
+    { "sku": "ITEM010", "name": "Canned Tomatoes", "unit": "can", "par_level": 40, "current_stock": 22, "price_per_unit": 80, "velocity": 5 },
+    { "sku": "ITEM011", "name": "Red Chilli Powder", "unit": "kg", "par_level": 6, "current_stock": 3, "price_per_unit": 200, "velocity": 0.5 },
+    { "sku": "ITEM012", "name": "Butter", "unit": "kg", "par_level": 10, "current_stock": 6, "price_per_unit": 350, "velocity": 1.2 },
+    { "sku": "ITEM013", "name": "Sugar", "unit": "kg", "par_level": 25, "current_stock": 20, "price_per_unit": 45, "velocity": 3 },
+    { "sku": "ITEM014", "name": "Flour", "unit": "kg", "par_level": 100, "current_stock": 60, "price_per_unit": 30, "velocity": 20 },
+    { "sku": "ITEM015", "name": "Milk", "unit": "ltr", "par_level": 50, "current_stock": 30, "price_per_unit": 60, "velocity": 25 },
+    { "sku": "ITEM016", "name": "Eggs", "unit": "dozen", "par_level": 50, "current_stock": 12, "price_per_unit": 90, "velocity": 12 },
+    { "sku": "ITEM017", "name": "Capsicum", "unit": "kg", "par_level": 18, "current_stock": 7, "price_per_unit": 70, "velocity": 6 },
+    { "sku": "ITEM018", "name": "Mushrooms", "unit": "kg", "par_level": 8, "current_stock": 2, "price_per_unit": 300, "velocity": 1 },
+    { "sku": "ITEM019", "name": "Brown Sugar", "unit": "kg", "par_level": 12, "current_stock": 8, "price_per_unit": 90, "velocity": 1 },
+    { "sku": "ITEM020", "name": "Yeast (pack)", "unit": "pack", "par_level": 40, "current_stock": 15, "price_per_unit": 8, "velocity": 5 }
+  ],
+  "sales": [
+    { "sku": "ITEM001", "daily_sales_last_7_days": [5, 4, 6, 5, 3, 5, 4] },
+    { "sku": "ITEM005", "daily_sales_last_7_days": [30, 28, 32, 33, 29, 31, 30] },
+    { "sku": "ITEM014", "daily_sales_last_7_days": [20, 22, 18, 19, 21, 20, 20] }
+  ]
+}

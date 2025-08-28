@@ -1,0 +1,32 @@
+# Dockerfile.api
+FROM python:3.11-slim
+
+# --- system deps
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential gcc libpq-dev curl ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+# --- non-root user
+RUN useradd --create-home --shell /bin/bash appuser
+WORKDIR /app
+
+# --- copy dependency files first (cache)
+COPY pyproject.toml poetry.lock* /app/ 2>/dev/null || true
+COPY requirements.txt /app/ 2>/dev/null || true
+
+# --- install dependencies
+# If you use poetry/pipenv, replace below with your tool commands.
+RUN pip install --upgrade pip setuptools wheel
+RUN if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+# --- copy app
+COPY . /app
+RUN chown -R appuser:appuser /app
+USER appuser
+
+ENV PYTHONUNBUFFERED=1
+ENV PORT=8000
+EXPOSE 8000
+
+# dev default: use reload. For production override CMD to a production server line.
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

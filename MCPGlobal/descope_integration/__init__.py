@@ -1,0 +1,1 @@
+# RestaurantSync Descope Integration Package

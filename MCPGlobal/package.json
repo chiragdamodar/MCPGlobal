@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "seed:notion": "node --experimental-modules scripts/seed-notion.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^3.0.0"
+  }
+}

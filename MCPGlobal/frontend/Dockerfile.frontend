@@ -1,0 +1,25 @@
+# Dockerfile.frontend
+# Stage 1: deps + dev
+FROM node:18-alpine AS base
+WORKDIR /app
+
+# install pnpm for faster installs (optional)
+RUN corepack enable && corepack prepare pnpm@latest --activate
+
+COPY package.json pnpm-lock.yaml* ./
+RUN pnpm install --frozen-lockfile --unsafe-perm
+
+# Copy sources
+COPY . .
+
+# default: development server (hot reload)
+ENV PORT=3000
+EXPOSE 3000
+CMD ["pnpm", "dev"]
+
+# --- Optional production stage (build + start)
+# To use production image, uncomment and build target=production
+FROM base AS production
+RUN pnpm build
+ENV NODE_ENV=production
+CMD ["pnpm", "start"]
